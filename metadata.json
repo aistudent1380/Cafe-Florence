@@ -1,0 +1,6 @@
+{
+  "name": "FLORENCE Coffee House | کافه فلورانس",
+  "description": "منوی دیجیتال تعاملی و سه‌بعدی کافه فلورانس — تجربه‌ای لوکس از قهوه‌های تخصصی، نوشیدنی‌های دست‌ساز و چیزکیک‌های ویژه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

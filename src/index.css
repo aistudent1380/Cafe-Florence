@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@import "./styles/fonts.css";
+
+@layer base {
+  /* Botanical Daylight — Light Milky Cream Background Tokens */
+  :root {
+    color-scheme: light;
+    --bg-canvas: #FBF6EC;
+    --bg-surface: #FBF6EC;
+    --bg-surface-alt: #FBF6EC;
+    --text-primary: #1B4B3C;
+    --text-secondary: #3A6456;
+    --text-muted: #4C7063;
+    --accent-primary: #225C49;
+    --accent-primary-hover: #184436;
+    --accent-secondary: #33837A;
+    --accent-warm: #B87E45;
+    --border-subtle: rgba(30, 92, 69, 0.34);
+    --border-strong: rgba(30, 92, 69, 0.65);
+
+    /* Semantic UI Helpers */
+    --accent-active: var(--accent-primary);
+    --accent-btn-text: #FFFFFF;
+    --nav-bg: rgba(251, 246, 236, 0.94);
+    --nav-top-scrim: rgba(251, 246, 236, 0.88);
+    --card-shadow: 0 8px 24px rgba(27, 75, 60, 0.06);
+    --card-hover-shadow: 0 18px 40px rgba(27, 75, 60, 0.12);
+    --modal-bg: #FFFFFF;
+    --grain-dot: rgba(34, 92, 73, 0.045);
+
+    /* Window / Elevated Panel Tokens (Crisp White Windows) */
+    --window-bg: #FFFFFF;
+    --window-bg-alt: #F6F0E3;
+    --window-text: #1B4B3C;
+    --window-text-secondary: #3A6456;
+    --window-text-muted: #507265;
+    --window-border: rgba(30, 92, 69, 0.48);
+    --window-border-strong: rgba(30, 92, 69, 0.72);
+    --window-accent: #225C49;
+    --window-accent-hover: #184436;
+    --window-btn-bg: #225C49;
+    --window-btn-hover: #184436;
+    --window-btn-text: #FFFFFF;
+    --window-warm: #A86F38;
+  }
+
+  html {
+    direction: rtl;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Yekan Bakh", "Vazirmatn", system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Yekan Bakh", "Vazirmatn", system-ui, -apple-system, sans-serif;
+    font-weight: 500;
+    overflow-x: clip;
+    line-height: 1.75;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-weight: 500;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body {
+      transition: none;
+    }
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display-fa {
+    font-family: "Doran", "Yekan Bakh", "Vazirmatn", serif;
+    text-wrap: balance;
+  }
+
+  .font-editorial-en {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    letter-spacing: 0.08em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.florence-grain {
+  background-image: radial-gradient(var(--grain-dot) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.florence-card {
+  background-color: var(--window-bg);
+  border-width: 1.5px;
+  border-color: var(--window-border);
+  color: var(--window-text);
+  box-shadow: var(--card-shadow);
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.florence-card:hover {
+  border-color: var(--window-accent);
+  box-shadow: var(--card-hover-shadow);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-secondary);
+}
+
+input[type="range"].florence-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].florence-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  border-radius: 9999px;
+  background: var(--accent-primary);
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 2px 8px rgba(13, 23, 20, 0.28);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].florence-range::-webkit-slider-thumb:hover {
+  background: var(--accent-primary-hover);
+  transform: scale(1.15);
+}
+
+input[type="range"].florence-range::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 9999px;
+  background: var(--accent-primary);
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 2px 8px rgba(13, 23, 20, 0.28);
+}
